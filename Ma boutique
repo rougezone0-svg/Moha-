@@ -1,0 +1,178 @@
+<!DOCTYPE html>  <html lang="fr">  
+<head>  
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>Ma Boutique Digitale</title>  
+  <style>  
+    body {  
+      font-family: Arial, sans-serif;  
+      margin: 0;  
+      background:#f9f9f9;  
+    }  
+    header {  
+      background-color: #333;  
+      color: white;  
+      padding: 40px 20px;  
+      text-align: center;  
+    }  
+    header h1 {  
+      margin: 0;  
+      font-size: 2rem;  
+    }  
+    header p {  
+      margin-top: 10px;  
+      font-size: 1rem;  
+    }  
+    .section-title {  
+      text-align: center;  
+      margin: 40px 0 20px;  
+      font-size: 1.8rem;  
+    }  
+    .products {  
+      display: grid;  
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));  
+      gap: 20px;  
+      padding: 20px;  
+      max-width: 1200px;  
+      margin: 0 auto;  
+    }  
+    .product {  
+      background: white;  
+      border: 1px solid #ccc;  
+      border-radius: 8px;  
+      padding: 20px;  
+      text-align: center;  
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);  
+    }  
+    .product img {  
+      max-width: 100%;  
+      height: auto;  
+      border-radius: 4px;  
+    }  
+    .buy-btn, .whatsapp-btn {  
+      display:block;  
+      margin:10px 0;  
+      padding:10px;  
+      text-align:center;  
+      background:#28a745;  
+      color:#fff;  
+      text-decoration:none;  
+      border-radius:8px;  
+    }  
+    .whatsapp-btn {  
+      background:#25D366;  
+    }  
+    footer {  
+      background:#333;  
+      color: White ;  
+      text-align:center;  
+      padding:20px;  
+      margin-top:40px;  
+    }  
+  </style>  
+</head>  
+<body>    <!-- EN-TÊTE -->    <header>  
+    <h1>Ma Boutique Digitale</h1>  
+    <p>Produits numériques & paiements simples par Mobile money</p>  
+  </header>    <!-- SECTION PRODUITS -->    <h2 class="section-title">Nos Produits</h2>  
+  <div class="products">  
+    <!-- Produit 1 -->  
+    <div class="product">  
+      <img src="produit1.jpg" alt="Produit 1">  
+      <h3>Produit 1</h3>  
+      <p>Prix : 5 000 FCFA</p>  
+      <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+      <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%201%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+    </div>  <!-- Produit 2 -->  
+<div class="product">  
+  <img src="produit2.jpg" alt="Produit 2">  
+  <h3>Produit 2</h3>  
+  <p>Prix : 10 000 FCFA</p>  
+  <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+  <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%202%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+</div>  
+
+<!-- Produit 3 -->  
+<div class="product">  
+  <img src="produit3.jpg" alt="Produit 3">  
+  <h3>Produit 3</h3>  
+  <p>Prix : 15 000 FCFA</p>  
+  <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+  <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%203%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+</div>
+
+  </div>  
+ <!-- Produit 3 -->  
+    <div class="product">  
+      <img src="produit4.jpg" alt="Produit 4">  
+      <h3>Produit 4</h3>  
+      <p>Prix : 15 000 FCFA</p>  
+      <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+      <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%203%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+    </div>  
+  </div>  
+   <!-- Produit 4-->  
+    <div class="product">  
+      <img src="produit5.jpg" alt="Produit 5">  
+      <h3>Produit 5</h3>  
+      <p>Prix : 15 000 FCFA</p>  
+      <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+      <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%203%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+    </div>  
+  </div>  
+   <!-- Produit 5 -->  
+    <div class="product">  
+      <img src="produit6.jpg" alt="Produit 6">  
+      <h3>Produit 6</h3>  
+      <p>Prix : 15 000 FCFA</p>  
+      <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+      <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%203%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+    </div>  
+  </div>  
+   <!-- Produit 6 -->  
+    <div class="product">  
+      <img src="produit7.jpg" alt="Produit 7">  
+      <h3>Produit 7</h3>  
+      <p>Prix : 15 000 FCFA</p>  
+      <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+      <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%203%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+    </div>  
+  </div>  
+   <!-- Produit 7 -->  
+    <div class="product">  
+      <img src="produit8.jpg" alt="Produit 8">  
+      <h3>Produit 8</h3>  
+      <p>Prix : 15 000 FCFA</p>  
+      <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+      <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%203%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+    </div>  
+  </div>  
+   <!-- Produit 8 -->  
+    <div class="product">  
+      <img src="produit9.jpg" alt="Produit 9">  
+      <h3>Produit 9</h3>  
+      <p>Prix : 15 000 FCFA</p>  
+      <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+      <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%203%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+    </div>  
+  </div>  
+   <!-- Produit 9 -->  
+    <div class="product">  
+      <img src="produit10.jpg" alt="Produit 10">  
+      <h3>Produit 10</h3>  
+      <p>Prix : 15 000 FCFA</p>  
+      <a href="tel:+223XXXXXXXXX" class="buy-btn">Acheter maintenant</a>  
+      <a href="https://wa.me/223XXXXXXXXX?text=Bonjour%20je%20viens%20de%20payer%20le%20Produit%203%20voici%20ma%20preuve" class="whatsapp-btn">Envoyer la preuve sur WhatsApp</a>  
+    </div>  
+  </div>  
+   <!-- Produit 10 -->  
+  <!-- SECTION CONTACT -->  
+  <h2 class="section-title">Contact</h2>  
+  <div style="text-align:center; padding:20px;">  
+    <p>Pour toute question, contactez-nous sur WhatsApp ou par téléphone :</p>  
+    <a href="https://wa.me/22377297130" class="whatsapp-btn" style="display:inline-block;max-width:200px;">Nous écrire sur WhatsApp</a>  
+  </div>    <!-- PIED DE PAGE -->    <footer>  
+    &copy; 2025 Ma Boutique Digitale – Tous droits réservés.  
+  </footer>  </body>  
+</html>  
+
